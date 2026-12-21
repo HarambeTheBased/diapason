@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <title>Diapasón</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Guitarra y composición, un rato cada día: técnica, mástil, armonía, estándares con banda, partituras desde una foto y un taller para escribir tu música." />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src 'self' blob: data:; font-src 'self' data:; connect-src 'self' blob: data:" />
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1C232D" media="(prefers-color-scheme: dark)" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icono-192.png" type="image/png" />
+    <link rel="apple-touch-icon" href="icono-180.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Diapasón" />
+    <link rel="stylesheet" href="letras.css" />
+    <link rel="stylesheet" href="estilo.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="bar">
+        <button class="bk" id="bk" hidden aria-label="Atrás"></button>
+        <h1 id="ti" style="grid-column: 2">Diapasón</h1>
+        <div id="rt"></div>
+      </header>
+      <main id="v"></main>
+      <nav class="tabs" aria-label="Secciones"></nav>
+    </div>
+    <div id="mo" hidden></div>
+    <div id="to" role="status"></div>
+    <div id="mon" aria-live="polite"></div>
+    <div id="ce" role="dialog" aria-modal="true" aria-label="Premio" hidden></div>
+    <noscript>Diapasón necesita JavaScript.</noscript>
+    <script src="teoria.js"></script>
+    <script src="sonido.js"></script>
+    <script src="partitura.js"></script>
+    <script src="contenido.js"></script>
+    <script src="nucleo.js"></script>
+    <script src="pantallas.js"></script>
+    <script src="estudio.js"></script>
+    <script src="inicio.js"></script>
+  </body>
+</html>
